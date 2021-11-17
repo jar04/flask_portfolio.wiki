@@ -1,1 +1,1 @@
-Welcome to the flask_portfolio wiki!
+Welcome to the TEAM MILKSHAKE wiki!
