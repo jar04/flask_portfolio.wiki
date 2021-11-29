@@ -1,0 +1,3 @@
+This is a world interactive website that our scrum team developed to help others learn about different countries and their diverse cultures. On this website, our team included many dropdown menus containing information about each country. Learn about us, new languages, best travel destinations, traditions, and interesting statistics in the form of api databases to stay informed about our world.
+
+[Website Layout with details](https://docs.google.com/document/d/1tb-dejgl3LDyOKPLLTXAAF7qAneWY_KO6omHmS9C-_Y/edit?usp=sharing) 
