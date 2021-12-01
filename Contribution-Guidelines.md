@@ -1,14 +1,29 @@
 ## Gitignore
+Get rid of .idea on git. 
 
-How have you started you GitHub project?  Did you create a .gitignore to avoid committing files that don't belong in version control?  Did you make sure NO .idea files are in your 
-GitHub repository.
+Make sure git.ignore is updated and active
+
+If .gitignore does not have the following on your local: .idea, *.xml, *.iws, *.iml, *.ipr, then make sure to add before committing/pushing
 
 ## Commits
 Our group made a policy to always pull before we push any commits. Therefore, we wouldn't override another members commits. 
-How do you manage commits to avoid problems?  
+
+Never push a file that you didn't create or edit
+
+Commit only impacts your local so you can edit on your own version
 
 ## Pull
-Have you considered branching techniques with pull requests?  
+Always pull at the start of class to avoid conflicts with merge
+
+Communicates what the coder want to do with the code
+
+Pull request: like an issue associated with a merge
+
+Pull request is better than the other types
+
+Branches/Pull Requests are not in use but may be used when we learn more about it
 
 ## Merge 
-What actions will you  take this Trimester to get better at managing merge or commit problems?
+To prevent the merge problem create new branches or fork to help members work on projects features without affecting the main, and are merged when fully working
+
+Always pull before pushing to avoid conflicts with merge
