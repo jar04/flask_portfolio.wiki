@@ -5,3 +5,23 @@ Down below are links to the website idea(which includes a wireframe) and a start
 
 # Wireframe
 # Brainwrite
+Home page-leads to project description and map, with each country being a button that can be selected
+The country you click on would give info:
+-learn about different cultures, foods, traditions, best things to do etc…
+
+About us-learn about the people behind global networking  
+
+Project green-learn about the environment, current events, climate change solutions, weather api, sustainability etc…
+
+World clock- users would be able to see local time of different countries
+
+Language translator- we could make it like a type of game slot where it would generate a random country or we could just make a search bar so users would look up a country they're interested that want to translate short phrases and words
+
+Rankings-covid statistics, best countries to visit/live in, countries with the lowest crime, countries with highest gdp, countries with most pollution, population(least/most populated countries). 
+
+Game activities-for more interaction on our website, there could be Kahoot relating to countries or games like there can be a game relating to sustainability titled “what is your carbon footprint?”
+
+Minilabs-this would just be a dropdown to all our technicals/required class activities
+
+Give us feedback- allow users to leave reviews and star ratings(/5)
+***The night mode button on the bottom left can have a similar function as a grayscale but instead of the image turning gray it could be a night version of the world/map.***
