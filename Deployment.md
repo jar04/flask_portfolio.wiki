@@ -25,7 +25,7 @@ We may also need to install a requirements.txt Once we set up python virtual env
 
 Test the run of Python in browser 
 
-Gunicorn
+### Gunicorn
 Run this in terminal: (homesite) pi@raspberrypi:~/flask-idea-homesite $ homesite/bin/gunicorn --bind 0.0.0.0:5000 main:app Test the gunicorn in browser, and look on nighthawkcsp to see how to get out of virtualnev and get to home directory
 
 Create System Files (Gunicorn + Nginx) Build the Gunicorn configuration file in terminal (with commands from nighthawkcsp)
