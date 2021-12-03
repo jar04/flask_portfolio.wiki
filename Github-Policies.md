@@ -27,3 +27,5 @@ Branches/Pull Requests are not in use but may be used when we learn more about i
 To prevent the merge problem create new branches or fork to help members work on projects features without affecting the main, and are merged when fully working
 
 Always pull before pushing to avoid conflicts with merge
+
+Trying to incorporate branching when trying to merge in GitHub
