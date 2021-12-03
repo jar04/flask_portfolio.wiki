@@ -4,7 +4,7 @@ The color theme we were planning on doing is a light/dark mode concept that acts
 Down below are links to the website idea(which includes a wireframe) and a starting blueprint directory to follow for our project layout in intelliJ to stay organized while building the website.  
 
 # Wireframe
-![Wire Frame Image](https://ibb.co/H7Wt1hy)
+![Wire Frame Image](https://i.ibb.co/2qDvmZr/Screen-Shot-2021-12-02-at-1-13-12-PM.png)
 
 # Brainwrite
 Home page-leads to project description and map, with each country being a button that can be selected
