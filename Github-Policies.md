@@ -13,7 +13,7 @@ Never push a file that you didn't create or edit
 Commit only impacts your local so you can edit on your own version
 
 ## Pull
-Always pull at the start of class to avoid conflicts with merge
+Always pull at the start of class at 1:05 or 12:20 to avoid conflicts with merge
 
 Communicates what the coder want to do with the code
 
