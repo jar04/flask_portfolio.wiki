@@ -19,6 +19,12 @@ If Deployment Manager is unable to update before delivery day, our GitHub Admin 
 * James
 * Daniel
 
+Our website will be updated every Friday using these commands:
+
+cd jar04-portfolio
+git pull
+sudo systemctl restart <service.name>
+
 
 ## Verification
 Our Scrum Master will be in charge of verifying we all have committed and pushed all of our code so it's ready for deploying.
