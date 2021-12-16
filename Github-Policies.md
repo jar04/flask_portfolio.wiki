@@ -26,12 +26,15 @@ Communicates what the coder want to do with the code
 - Push it back to your repo.
 - Click the Compare & pull request button.
 - Click Create pull request to open a new pull request.
+- Branching is useful when many people are working on a portion of the same project
+- After branching and making your changes, submit a pull request to request to be added back into the main branch
 
-Pull request: like an issue associated with a merge
-
-Pull request is better than the other types
-
-Branches/Pull Requests are not in use but may be used when we learn more about it
+- When branching, please follow this [Branching Guide](https://docs.github.com/en/desktop/contributing-and-collaborating-using-github-desktop/making-changes-in-a-branch/managing-branches)
+- For pull requests follow this [Pull Requests Guide](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-pull-requests)
+- When pull requesting always put info that changed, and the group should decide to accept or not
+- Pull request: like an issue associated with a merge
+- Pull request is better than the other types
+- Branches/Pull Requests are not in use but may be used when we learn more about it
 
 ## Merge 
 To prevent the merge problem create new branches or fork to help members work on projects features without affecting the main, and are merged when fully working
