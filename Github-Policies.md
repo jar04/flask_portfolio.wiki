@@ -17,6 +17,16 @@ Always pull at the start of class at 1:05 or 12:20 to avoid conflicts with merge
 
 Communicates what the coder want to do with the code
 
+## Pull Request
+- Find a project you want to contribute to.
+- Fork it.
+- Clone it to your local system.
+- Make a new branch.
+- Make your changes.
+- Push it back to your repo.
+- Click the Compare & pull request button.
+- Click Create pull request to open a new pull request.
+
 Pull request: like an issue associated with a merge
 
 Pull request is better than the other types
