@@ -27,6 +27,9 @@ Our website will be updated every Friday using these commands:
 
 -sudo systemctl restart <service.name>
 
+## Branching and Pull Requests
+If you branch and want to combine back with the main repository, ask for a pull request so we can confirm your changes and make sure everything is functioning.
+This is done by branching out,  using a certain commit where you want to pull from, then making the changes after branching out. Once you've branched out, you can then send the pull request and from there we can review the changes, make sure everything works and the code looks optimized for our site. After that, the changes will be made to the main repo, and the process can repeat.
 
 ## Verification
 Our Scrum Master will be in charge of verifying we all have committed and pushed all of our code so it's ready for deploying.
