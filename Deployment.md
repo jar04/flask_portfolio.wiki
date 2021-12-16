@@ -48,7 +48,7 @@ check deployment: http://dnhs-flask-portfolio.online/
 	cd ~/flask_portfolio
 	git pull
 
-Nginx and Service Config:
+## Nginx and Service Config:
 ![Nginx and Service](https://i.ibb.co/19G3jpK/Screen-Shot-2021-12-16-at-11-57-54-AM.png)
 
 ## Verification
