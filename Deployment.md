@@ -22,7 +22,9 @@ If Deployment Manager is unable to update before delivery day, our GitHub Admin 
 Our website will be updated every Friday using these commands:
 
 -cd jar04-portfolio
+
 -git pull
+
 -sudo systemctl restart <service.name>
 
 
