@@ -1,0 +1,59 @@
+# Vocab
+
+Binary/Hexadecimal - Binary is characters represented using 0’s and 1’s, and a hexadecimal is a base 16 system used to represent characters, numbers and colors. Ex. Bit, Nibble, Byte
+
+Bit - A single binary digit, represented with a 0 or 1, and is the smallest piece of code.
+
+Nibble - A hexadecimal unit, and is represented using 4 bits. 
+Ex. 0000 → 0
+
+Byte - A single character, and is represented using 8 bits. 
+Ex. 1111 1111 → 255
+
+Lossless/Lossy Compression - Lossless allows no data to be lost when compressing data and can rebuild the original code perfectly, while lossy compression looses data while getting compressed, meaning some code is lost and the original code can’t be recovered normally.
+
+Metadata - Data that gives information about other data. 
+Ex. A student would have the metadata of grade and age.
+
+Computer Network - The ability for computers to connect with each other, send and receive data, information, and resources.
+
+Parallel/Distributed computing - This are way computers work together and by themselves. Parallel computing is when the computer does different things at the same time to save time. While Distributed computing is when different computers work together to do the same task. 
+Ex. A Google search
+
+Protocol - A set of rules/instructions to follow when something occurs.
+
+TCP/IP - IP is the unique address which data is being sent to, and TCP is the process in which data is sent to the IP.
+
+HTTP - A protocol that allows people to communicate data with each other by transmitting data to and from clients and servers.
+
+GET - Supplies data, and includes all of the data inside of the URL.
+
+POST - Provides data straight to the server rather than the URL.
+
+MVC - Model, View, and Controller used to develop user interfaces. View is what you see, controller user input, and model is the logic of the page.
+
+CRUD - Create, Read, Update, and Delete parts of database.
+
+FETCH - talks and gets data using a software program.
+
+Async - Something that happens in the background of loading, and doesn’t need a user input to function.
+
+REST - Representational State Transfer, A standard that all APIs have to follow in order to be used.
+
+API/Library - An API is a set of information that allows 2 mediums to communicate with each other. 
+
+OOP
+Class
+Attribute
+Method
+Object
+Procedures/Functions - A set of code that will perform a task, and will repeat the task whenever it is called upon.
+Data/Procedural Abstraction -
+Sort
+Search-Linear/Binary
+Blueprints
+
+
+
+
+
