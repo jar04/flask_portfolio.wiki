@@ -42,16 +42,26 @@ REST - Representational State Transfer, A standard that all APIs have to follow 
 
 API/Library - An API is a set of information that allows 2 mediums to communicate with each other. 
 
-OOP
-Class
-Attribute
-Method
-Object
+OOP - Object Oriented Programming, contains data and code and relies on classes
+
+Class - A code template for creating objects and assigning them functions or attributes
+
+Attribute - A changeable property in coding that can be set to certain values
+
+Method - A procedure that defines the objects inside of a class
+
+Object - A piece of code that can be assigned classes and attributes to perform actions
+
 Procedures/Functions - A set of code that will perform a task, and will repeat the task whenever it is called upon.
-Data/Procedural Abstraction -
-Sort
-Search-Linear/Binary
-Blueprints
+
+Data/Procedural Abstraction - Separation and simplification of data from its original source
+Ex. metadata --> information
+
+Sort - A rearranging operation done in an array or list
+
+Search-Linear/Binary - Methods for finding an element in a list. Linear searches the list one by one, Binary repeated cuts the list in half and searches the segments
+
+Blueprints - A plan or outline of software used before the actual creation of the software.
 
 
 
