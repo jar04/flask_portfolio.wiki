@@ -61,8 +61,9 @@ OOP - Object Oriented Programming, contains data and code and relies on classes
 
 Class - 
 * In html : A code template for creating objects and assigning them functions or attributes
-
+* **Ex.** `<div class="content_img" style="margin-left:2%">`
 * In python : A template for multiple functions
+* **Ex.** [LINK TO CODE](https://github.com/jar04/flask_portfolio/blob/8b2f5d15d585b4bab4ee623bac8831ebeb730401/model.py#L25)
 
 Attribute - A changeable property in coding that can be set to certain values
 * **Ex.** [LINK TO API CODE](https://github.com/jar04/flask_portfolio/blob/8b2f5d15d585b4bab4ee623bac8831ebeb730401/main.py#L91)
