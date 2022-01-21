@@ -50,9 +50,10 @@ REST - Representational State Transfer, A standard that all APIs have to follow 
 
 API/Library - An API is a set of information that allows 2 mediums to communicate with each other. 
 * **Ex.** ` 
-@app.route('/weather/', methods=['GET', 'POST'])
 
-def weather():
+    @app.route('/weather/', methods=['GET', 'POST'])
+
+    def weather():
 
     countrycode = ['105391811', '105368361', '105359777', '105341704', '105393052', '105392171']
 
@@ -84,15 +85,15 @@ def weather():
 
     return render_template("layouts/weather.html", weather=dictionarymasterlist)
 
-fivestars_list = []
+    fivestars_list = []
 
-fourstars_list = []
+    fourstars_list = []
 
-threestars_list = []
+    threestars_list = []
 
-twostars_list = []
+    twostars_list = []
 
-onestar_list = [] 
+    onestar_list = [] 
 
 `
 
