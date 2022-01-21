@@ -1,1 +1,67 @@
-transfer vocab here
+Binary: A numerical scheme that only contains 0 and 1 numerical values
+
+Hexadecimal: Base 16 system that shows how binary is represented and is used in mathematics and computing
+ 
+Bit: Smallest unit of data which is either 1 or 0
+
+Nibble: 4 Binary digits or half of a bit and is one hexadecimal digit
+
+Lossless Compression: When a file size is compressed the quality of the picture remains the same and can be decompressed to its original quality
+
+Lossy Compression: When a file size is compressed and the quality is remaining the same 
+
+Metadata: data that describes other data. E.g. the metadata of an image: author, size, resolution of the image
+
+Computer networking: a group of interconnected computing devices capable of sending or receiving data/or information
+
+Parallel computing:a computer that simultaneously executes multiple tasks assigned to them
+
+Distributed computing: when multiple computers work together to perform a certain task/share data i.e web search
+
+TCP/IP: The Internet protocol suite, commonly known as TCP/IP, is the set of communications protocols used in the Internet and similar computer networks
+
+HTTP: Hypertext Transfer Protocol which allows people to connect and communicate data on the world wide web
+
+GET: A request on HTTP used to retrieve and request data from a specified resource in a server
+
+POST: Used to send data to a server to create/update a source
+
+MVC:  Model view controller. is a design pattern for relating user interface with underlying data models. The model holds data, the view displays data in a web page, and the controller holds the main logic.
+
+CRUD: Create, Read, Update, and Delete. These 4 terms are emblematic of the basic processes needed in a persistent storage application mechanism. 
+Basically, it’s able to store data even when the device is powered off.
+
+Fetch: Provides a JavaScript interface for accessing and manipulating parts of the HTTP pipeline
+
+Async: application programming interfaces that return data for requests either immediately or at a later time
+
+REST: aka REST API, RESTful API. an architectural style for an API that uses HTTP requests to access and use data.
+
+APi: an interface that has a set of functions that allows programmers to access specific data of an application.
+
+Library: a set of pre-written code, collection of files
+
+Class: Class is a code template for creating objects and describes the contents of the objects that belong to it (can be compared to as a blueprint)
+
+Attribute: An attribute is basically just data stored into a class that represents states or qualities of a class or method. 
+
+OOP: Object oriented programming is a computer programming model that organizes software design around an “objects”
+
+Method: procedure associated with a class and defines the behavior of the objects that are created from the class
+
+Object: abstract data type which can contain different attributes 
+
+Procedures/Functions: Describes what a class-object can do 
+
+Data Abstraction: the reduction of a particular body of data to a simplified representation of the whole
+
+Procedural Abstraction: Whenever the same operation is performed in different places of a program, procedural abstraction gives a name to these operations
+
+Sort: algorithm that puts elements of a list into an order. e.i numerical order from least to greatest
+
+Search: Linear/Binary-Linear search is a method of finding elements in a list. While Binary search is a search that finds the middle element in a list.
+
+Blueprints: an outline of a software before projects and programs are actually made.
+
+
+
