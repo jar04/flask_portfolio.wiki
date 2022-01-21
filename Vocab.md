@@ -49,20 +49,18 @@ Async - Something that happens in the background of loading, and doesn’t need 
 REST - Representational State Transfer, A standard that all APIs have to follow in order to be used.
 
 API/Library - An API is a set of information that allows 2 mediums to communicate with each other. 
-* **Ex.** ` @app.route('/weather/', methods=['GET', 'POST'])
+* **Ex.** ` 
+@app.route('/weather/', methods=['GET', 'POST'])
 def weather():
     countrycode = ['105391811', '105368361', '105359777', '105341704', '105393052', '105392171']
     dictionarymasterlist = []  # this creates an empty list that all the dictionaries go into
     for item in countrycode:  # this is a for loop for all the country codes so that each one gets a response
         url = "https://foreca-weather.p.rapidapi.com/observation/latest/" + item
-
         querystring = {"lang": "en"}
-
         headers = {
             'x-rapidapi-host': "foreca-weather.p.rapidapi.com",
             'x-rapidapi-key': "00a6319afcmshb59ecb31e0a9dbap1c6de4jsn4b86a9198483"
         }
-
         response = requests.request("GET", url, headers=headers, params=querystring)
         list_of_dictionaries2 = response.json().get('observations')
         dictionarymasterlist = dictionarymasterlist + list_of_dictionaries2
@@ -73,7 +71,8 @@ fivestars_list = []
 fourstars_list = []
 threestars_list = []
 twostars_list = []
-onestar_list = [] `
+onestar_list = [] 
+`
 
 OOP - Object Oriented Programming, contains data and code and relies on classes
 
