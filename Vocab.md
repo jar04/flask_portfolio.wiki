@@ -22,9 +22,9 @@ Ex. A Google search
 
 Protocol - A set of rules/instructions to follow when something occurs.
 
-TCP/IP - IP is the unique address which data is being sent to, and TCP is the process in which data is sent to the IP.
+TCP/IP - Internet Protocol, or IP, is the unique address which data is being sent to, and Transmission Control Protocol, or TCP, is the process in which data is sent to the IP.
 
-HTTP - A protocol that allows people to communicate data with each other by transmitting data to and from clients and servers.
+HTTP - HyperText Transfer Protocol is a protocol that allows people to communicate data with each other by transmitting data to and from clients and servers.
 
 GET - Supplies data, and includes all of the data inside of the URL.
 
