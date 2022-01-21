@@ -1,16 +1,16 @@
 # Vocab
 
 Binary/Hexadecimal - Binary is characters represented using 0’s and 1’s, and a hexadecimal is a base 16 system used to represent characters, numbers and colors. 
-**Ex.** 110100, 7B316
+* **Ex.** 110100, 7B316
 
 Bit - A single binary digit, represented with a 0 or 1, and is the smallest piece of code. 
-**Ex.** 0, 1
+* **Ex.** 0, 1
 
 Nibble - A hexadecimal unit, and is represented using 4 bits. 
-**Ex.** 0000 → 0
+* **Ex.** 0000 → 0
 
 Byte - A single character, and is represented using 8 bits. 
-**Ex.** 1111 1111 → 255
+* **Ex.** 1111 1111 → 255
 
 Lossless/Lossy Compression - Lossless allows no data to be lost when compressing data and can rebuild the original code perfectly, while lossy compression looses data while getting compressed, meaning some code is lost and the original code can’t be recovered normally. 
 **Ex.** PNG as lossless, JPG as Lossy
