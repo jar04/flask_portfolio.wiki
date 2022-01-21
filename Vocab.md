@@ -33,6 +33,8 @@ HTTP - HyperText Transfer Protocol is a protocol that allows people to communica
 * **Ex. https**://www.spanishdict.com/
 
 GET - Supplies data, and includes all of the data inside of the URL
+* **Ex.** `@app.route('/kdr', methods=['GET', 'POST'])`
+
 POST - Provides data straight to the server rather than the URL
 * **Ex.** `@app.route('/kdr', methods=['GET', 'POST'])`
 
