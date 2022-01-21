@@ -82,7 +82,9 @@ Data/Procedural Abstraction - Separation and simplification of data from its ori
 Sort - A rearranging operation done in an array or list
 * **Ex.** [LINK TO CODE](https://github.com/jar04/flask_portfolio/blob/8b2f5d15d585b4bab4ee623bac8831ebeb730401/crud/templates/search.html#L74-L109)
 
-Search - Linear/Binary - Methods for finding an element in a list. Linear searches the list one by one, Binary repeated cuts the list in half and searches the segments
+Search - Methods for finding an element in a list.
+* Linear - Linear searches the list one by one
+* Binary - Binary repeated cuts the list in half and searches the segments
 * **Ex.** [LINK TO CODE](https://github.com/jar04/flask_portfolio/blob/8b2f5d15d585b4bab4ee623bac8831ebeb730401/crud/templates/search.html#L36-L111)
 
 Blueprints - A plan or outline of software used before the actual creation of the software.
