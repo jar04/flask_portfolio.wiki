@@ -62,6 +62,7 @@ OOP - Object Oriented Programming, contains data and code and relies on classes
 Class - A code template for creating objects and assigning them functions or attributes
 
 Attribute - A changeable property in coding that can be set to certain values
+* **Ex.** [LINK TO API CODE](https://github.com/jar04/flask_portfolio/blob/8b2f5d15d585b4bab4ee623bac8831ebeb730401/main.py#L91)
 
 Method - A procedure that defines the objects inside of a class
 * **Ex.** `@app.route('/weather', methods=['GET', 'POST'])`
