@@ -23,15 +23,18 @@ Computer Network - The ability for computers to connect with each other, send an
 Parallel/Distributed computing - This are way computers work together and by themselves. Parallel computing is when the computer does different things at the same time to save time. While Distributed computing is when different computers work together to do the same task. 
 **Ex.** A Google search
 
-Protocol - A set of rules/instructions to follow when something occurs.
+Protocol - A set of rules/instructions to follow when something occurs. 
+**Ex.** IP or Ethernet
 
 TCP/IP - Internet Protocol, or IP, is the unique address which data is being sent to, and Transmission Control Protocol, or TCP, is the process in which data is sent to the IP.
+**Ex.** 192.158.1.38
 
 HTTP - HyperText Transfer Protocol is a protocol that allows people to communicate data with each other by transmitting data to and from clients and servers.
+**Ex. https**://www.spanishdict.com/
 
-GET - Supplies data, and includes all of the data inside of the URL.
-
-POST - Provides data straight to the server rather than the URL.
+GET - Supplies data, and includes all of the data inside of the URL
+POST - Provides data straight to the server rather than the URL
+**Ex.** `@app.route('/kdr', methods=['GET', 'POST'])`
 
 MVC - Model, View, and Controller used to develop user interfaces. View is what you see, controller user input, and model is the logic of the page.
 
