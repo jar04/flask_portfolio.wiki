@@ -19,6 +19,7 @@ Metadata - Data that gives information about other data.
 * **Ex.** A student would have the metadata of grade and age.
 
 Computer Network - The ability for computers to connect with each other, send and receive data, information, and resources.
+* **Ex.** LAN, Local Area Network
 
 Parallel/Distributed computing - This are way computers work together and by themselves. Parallel computing is when the computer does different things at the same time to save time. While Distributed computing is when different computers work together to do the same task. 
 * **Ex.** A Google search
