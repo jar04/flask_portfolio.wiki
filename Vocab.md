@@ -61,7 +61,7 @@ Method - A procedure that defines the objects inside of a class
 Object - A piece of code that can be assigned classes and attributes to perform actions
 
 Procedures/Functions - A set of code that will perform a task, and will repeat the task whenever it is called upon.
-* **Ex.** def weather():
+* **Ex.** `def weather():`
 
 Data/Procedural Abstraction - Separation and simplification of data from its original source
 * **Ex.** metadata --> information
