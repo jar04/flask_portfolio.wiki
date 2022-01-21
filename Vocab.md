@@ -74,6 +74,7 @@ Data/Procedural Abstraction - Separation and simplification of data from its ori
 * **Ex.** metadata --> information
 
 Sort - A rearranging operation done in an array or list
+* **Ex.** [LINK TO CODE](https://github.com/jar04/flask_portfolio/blob/8b2f5d15d585b4bab4ee623bac8831ebeb730401/crud/templates/search.html#L74-L109)
 
 Search - Linear/Binary - Methods for finding an element in a list. Linear searches the list one by one, Binary repeated cuts the list in half and searches the segments
 
