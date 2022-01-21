@@ -75,9 +75,10 @@ Data/Procedural Abstraction - Separation and simplification of data from its ori
 
 Sort - A rearranging operation done in an array or list
 
-Search-Linear/Binary - Methods for finding an element in a list. Linear searches the list one by one, Binary repeated cuts the list in half and searches the segments
+Search - Linear/Binary - Methods for finding an element in a list. Linear searches the list one by one, Binary repeated cuts the list in half and searches the segments
 
 Blueprints - A plan or outline of software used before the actual creation of the software.
+* **Ex.** [LINK TO BRAINWRITE](https://docs.google.com/document/d/1tb-dejgl3LDyOKPLLTXAAF7qAneWY_KO6omHmS9C-_Y/edit)
 
 
 
