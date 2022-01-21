@@ -41,13 +41,18 @@ POST - Provides data straight to the server rather than the URL
 
 MVC - Model, View, and Controller used to develop user interfaces. View is what you see, controller user input, and model is the logic of the page.
 * **Ex.** [LINK TO CRUD](https://github.com/jar04/flask_portfolio/tree/main/crud)
+
 CRUD - Create, Read, Update, and Delete parts of database.
+* **Ex.** [LINK TO CRUD](https://github.com/jar04/flask_portfolio/tree/main/crud)
 
 FETCH - talks and gets data using a software program.
+* **Ex.** [LINK TO CRUD](https://github.com/jar04/flask_portfolio/tree/main/crud)
 
 Async - Something that happens in the background of loading, and doesn’t need a user input to function.
+* **Ex.** [LINK TO CRUD](https://github.com/jar04/flask_portfolio/tree/main/crud)
 
 REST - Representational State Transfer, A standard that all APIs have to follow in order to be used.
+* **Ex.** [LINK TO API CODE](https://github.com/jar04/flask_portfolio/blob/8b2f5d15d585b4bab4ee623bac8831ebeb730401/main.py#L91)
 
 API/Library - An API is a set of information that allows 2 mediums to communicate with each other. 
 * **Ex.** [LINK TO API CODE](https://github.com/jar04/flask_portfolio/blob/8b2f5d15d585b4bab4ee623bac8831ebeb730401/main.py#L91)
