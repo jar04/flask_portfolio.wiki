@@ -49,7 +49,7 @@ Async - Something that happens in the background of loading, and doesn’t need 
 REST - Representational State Transfer, A standard that all APIs have to follow in order to be used.
 
 API/Library - An API is a set of information that allows 2 mediums to communicate with each other. 
-* **Ex.** `@app.route('/weather/', methods=['GET', 'POST'])
+* **Ex.** ` @app.route('/weather/', methods=['GET', 'POST'])
 def weather():
     countrycode = ['105391811', '105368361', '105359777', '105341704', '105393052', '105392171']
     dictionarymasterlist = []  # this creates an empty list that all the dictionaries go into
@@ -73,7 +73,7 @@ fivestars_list = []
 fourstars_list = []
 threestars_list = []
 twostars_list = []
-onestar_list = []`
+onestar_list = [] `
 
 OOP - Object Oriented Programming, contains data and code and relies on classes
 
