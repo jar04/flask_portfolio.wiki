@@ -59,7 +59,10 @@ API/Library - An API is a set of information that allows 2 mediums to communicat
 
 OOP - Object Oriented Programming, contains data and code and relies on classes
 
-Class - A code template for creating objects and assigning them functions or attributes
+Class - 
+* In html : A code template for creating objects and assigning them functions or attributes
+
+* In python : A template for multiple functions
 
 Attribute - A changeable property in coding that can be set to certain values
 * **Ex.** [LINK TO API CODE](https://github.com/jar04/flask_portfolio/blob/8b2f5d15d585b4bab4ee623bac8831ebeb730401/main.py#L91)
@@ -79,6 +82,7 @@ Sort - A rearranging operation done in an array or list
 * **Ex.** [LINK TO CODE](https://github.com/jar04/flask_portfolio/blob/8b2f5d15d585b4bab4ee623bac8831ebeb730401/crud/templates/search.html#L74-L109)
 
 Search - Linear/Binary - Methods for finding an element in a list. Linear searches the list one by one, Binary repeated cuts the list in half and searches the segments
+* **Ex.** [LINK TO CODE](https://github.com/jar04/flask_portfolio/blob/8b2f5d15d585b4bab4ee623bac8831ebeb730401/crud/templates/search.html#L36-L111)
 
 Blueprints - A plan or outline of software used before the actual creation of the software.
 * **Ex.** [LINK TO BRAINWRITE](https://docs.google.com/document/d/1tb-dejgl3LDyOKPLLTXAAF7qAneWY_KO6omHmS9C-_Y/edit)
