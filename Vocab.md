@@ -34,10 +34,10 @@ HTTP - HyperText Transfer Protocol is a protocol that allows people to communica
 * **Ex. https**://www.spanishdict.com/
 
 GET - Supplies data, and includes all of the data inside of the URL
-* **Ex.** `@app.route('/kdr', methods=['GET', 'POST'])`
+* **Ex.** `@app.route('/weather', methods=['GET', 'POST'])`
 
 POST - Provides data straight to the server rather than the URL
-* **Ex.** `@app.route('/kdr', methods=['GET', 'POST'])`
+* **Ex.** `@app.route('/weather', methods=['GET', 'POST'])`
 
 MVC - Model, View, and Controller used to develop user interfaces. View is what you see, controller user input, and model is the logic of the page.
 * **Ex.** [LINK TO CRUD](https://github.com/jar04/flask_portfolio/tree/main/crud)
@@ -64,6 +64,7 @@ Class - A code template for creating objects and assigning them functions or att
 Attribute - A changeable property in coding that can be set to certain values
 
 Method - A procedure that defines the objects inside of a class
+* **Ex.** `@app.route('/weather', methods=['GET', 'POST'])`
 
 Object - A piece of code that can be assigned classes and attributes to perform actions
 
