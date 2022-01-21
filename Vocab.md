@@ -13,28 +13,28 @@ Byte - A single character, and is represented using 8 bits.
 * **Ex.** 1111 1111 → 255
 
 Lossless/Lossy Compression - Lossless allows no data to be lost when compressing data and can rebuild the original code perfectly, while lossy compression looses data while getting compressed, meaning some code is lost and the original code can’t be recovered normally. 
-**Ex.** PNG as lossless, JPG as Lossy
+* **Ex.** PNG as lossless, JPG as Lossy
 
 Metadata - Data that gives information about other data. 
-**Ex.** A student would have the metadata of grade and age.
+* **Ex.** A student would have the metadata of grade and age.
 
 Computer Network - The ability for computers to connect with each other, send and receive data, information, and resources.
 
 Parallel/Distributed computing - This are way computers work together and by themselves. Parallel computing is when the computer does different things at the same time to save time. While Distributed computing is when different computers work together to do the same task. 
-**Ex.** A Google search
+* **Ex.** A Google search
 
 Protocol - A set of rules/instructions to follow when something occurs. 
-**Ex.** IP or Ethernet
+* **Ex.** IP or Ethernet
 
 TCP/IP - Internet Protocol, or IP, is the unique address which data is being sent to, and Transmission Control Protocol, or TCP, is the process in which data is sent to the IP.
-**Ex.** 192.158.1.38
+* **Ex.** 192.158.1.38
 
 HTTP - HyperText Transfer Protocol is a protocol that allows people to communicate data with each other by transmitting data to and from clients and servers.
-**Ex. https**://www.spanishdict.com/
+* **Ex. https**://www.spanishdict.com/
 
 GET - Supplies data, and includes all of the data inside of the URL
 POST - Provides data straight to the server rather than the URL
-**Ex.** `@app.route('/kdr', methods=['GET', 'POST'])`
+* **Ex.** `@app.route('/kdr', methods=['GET', 'POST'])`
 
 MVC - Model, View, and Controller used to develop user interfaces. View is what you see, controller user input, and model is the logic of the page.
 
@@ -61,7 +61,7 @@ Object - A piece of code that can be assigned classes and attributes to perform 
 Procedures/Functions - A set of code that will perform a task, and will repeat the task whenever it is called upon.
 
 Data/Procedural Abstraction - Separation and simplification of data from its original source
-Ex. metadata --> information
+* Ex. metadata --> information
 
 Sort - A rearranging operation done in an array or list
 
