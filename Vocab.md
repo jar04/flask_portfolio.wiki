@@ -40,7 +40,7 @@ POST - Provides data straight to the server rather than the URL
 * **Ex.** `@app.route('/kdr', methods=['GET', 'POST'])`
 
 MVC - Model, View, and Controller used to develop user interfaces. View is what you see, controller user input, and model is the logic of the page.
-
+* **Ex.** [LINK TO CRUD](https://github.com/jar04/flask_portfolio/tree/main/crud)
 CRUD - Create, Read, Update, and Delete parts of database.
 
 FETCH - talks and gets data using a software program.
