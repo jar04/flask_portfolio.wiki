@@ -4,19 +4,22 @@ Hexadecimal: Base 16 system that shows how binary is represented and is used in 
  
 Bit: Smallest unit of data which is either 1 or 0
 
-Nibble: 4 Binary digits or half of a bit and is one hexadecimal digit
+Nibble: Any 4 Binary digits or half of a byte and is one hexadecimal digit 
 
-Lossless Compression: When a file size is compressed the quality of the picture remains the same and can be decompressed to its original quality
+Lossless Compression: When a file size is compressed the quality of the picture remains the same and can be decompressed to its original quality (Ex: Png)
 
-Lossy Compression: When a file size is compressed and the quality is remaining the same 
+Lossy Compression: When a file size is compressed and the quality can't be returned to its original quality  (Ex:jpg)
 
 Metadata: data that describes other data. E.g. the metadata of an image: author, size, resolution of the image
 
-Computer networking: a group of interconnected computing devices capable of sending or receiving data/or information
+Computer networking: a group of two or more interconnected computing devices capable of sending or receiving data/or information for the purpose of communicating data electronically
 
-Parallel computing:a computer that simultaneously executes multiple tasks assigned to them
 
-Distributed computing: when multiple computers work together to perform a certain task/share data i.e web search
+Parallel computing: a computer with several processors that simultaneously executes multiple tasks assigned to them 
+
+![Parallel Computing Example](https://assets-global.website-files.com/5debb9b4f88fbc3f702d579e/61c9fbbd6ed8551b471954ea_Parallel-Computing-Diagram.gif)
+
+Distributed computing: when multiple computers containing multiple software components which work together to perform a certain task/share data i.e web search
 
 TCP/IP: The Internet protocol suite, commonly known as TCP/IP, is the set of communications protocols used in the Internet and similar computer networks
 
