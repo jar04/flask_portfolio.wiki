@@ -73,6 +73,9 @@ Method - A procedure that defines the objects inside of a class
 * **Ex.** `@app.route('/weather', methods=['GET', 'POST'])`
 
 Object - A piece of code that can be assigned classes and attributes to perform actions
+* **Ex.** ![IMG](https://www.google.com/url?sa=i&url=https%3A%2F%2Fsearchapparchitecture.techtarget.com%2Fdefinition%2Fobject-oriented-programming-OOP&psig=AOvVaw3sXr_dNWCYis92HysdxRiH&ust=1643142102458000&source=images&cd=vfe&ved=0CAsQjRxqFwoTCPjFiL2by_UCFQAAAAAdAAAAABAO)
+
+Clash of Clans layout
 
 Procedures/Functions - A set of code that will perform a task, and will repeat the task whenever it is called upon.
 * **Ex.** `def weather():`
