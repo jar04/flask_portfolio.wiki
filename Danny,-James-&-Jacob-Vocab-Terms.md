@@ -24,6 +24,10 @@ Metadata: data that describes other data
 
 Computer networking: a group of two or more interconnected computing devices capable of sending or receiving data/or information for the purpose of communicating data electronically
 
+***
+
+![Computer Networking Example](https://ophtek.com/wp-content/uploads/2013/07/networking_540x405.jpg)
+
 Parallel computing: a computer with several processors that simultaneously executes multiple tasks assigned to them 
 
  
@@ -32,6 +36,9 @@ Parallel computing: a computer with several processors that simultaneously execu
 
 
 Distributed computing: when multiple computers containing multiple software components which work together to perform a certain task/share data i.e web search
+***
+
+![Distributed Computing Example](https://i2.wp.com/examplanning.com/wp-content/uploads/2018/06/Cloud-Computing-vs-Distributed-Computing.jpg?fit=750%2C501&ssl=1)
 
 TCP/IP: The Internet protocol suite, commonly known as TCP/IP, is the set of communications protocols used in the Internet and similar computer networks
 
