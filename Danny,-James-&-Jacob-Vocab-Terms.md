@@ -19,14 +19,17 @@ Lossless Compression: When a file size is compressed the quality of the picture 
 Lossy Compression: When a file size is compressed and the quality can't be returned to its original quality 
 * JPG
 
-Metadata: data that describes other data. E.g. the metadata of an image: author, size, resolution of the image
+Metadata: data that describes other data
+*  the metadata of an image: author, size, resolution of the image
 
 Computer networking: a group of two or more interconnected computing devices capable of sending or receiving data/or information for the purpose of communicating data electronically
 
-
 Parallel computing: a computer with several processors that simultaneously executes multiple tasks assigned to them 
 
+ 
+***
 ![Parallel Computing Example](https://assets-global.website-files.com/5debb9b4f88fbc3f702d579e/61c9fbbd6ed8551b471954ea_Parallel-Computing-Diagram.gif)
+
 
 Distributed computing: when multiple computers containing multiple software components which work together to perform a certain task/share data i.e web search
 
