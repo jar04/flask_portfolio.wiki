@@ -58,6 +58,7 @@ API/Library - An API is a set of information that allows 2 mediums to communicat
 * **Ex.** [LINK TO API CODE](https://github.com/jar04/flask_portfolio/blob/8b2f5d15d585b4bab4ee623bac8831ebeb730401/main.py#L91)
 
 OOP - Object Oriented Programming, contains data and code and relies on classes
+* **Ex.** Classes, Objects, Methods, Attributes
 
 Class - 
 * In html : A code template for creating objects and assigning them functions or attributes
