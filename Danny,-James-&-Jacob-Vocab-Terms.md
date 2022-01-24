@@ -1,44 +1,16 @@
-Binary: A numerical scheme that only contains 0 and 1 numerical values 
-* 0000, 0101, 1010
-
-Hexadecimal: Base 16 system that shows how binary is represented and is used in mathematics and computing
-* 0xAF12,0x8B3F,0xDE28 
- 
-Bit: Smallest unit of data which is either 1 or 0 
-*  0,1
-
-Nibble: Any 4 Binary digits or half of a byte and is one hexadecimal digit 
-* 0000=0
-
-Byte: Represents 8 bits and is one character 
-* 1111 1111 = 255
-
-Lossless Compression: When a file size is compressed the quality of the picture remains the same and can be decompressed to its original quality 
-* PNG
-
-Lossy Compression: When a file size is compressed and the quality can't be returned to its original quality 
-* JPG
-
-Metadata: data that describes other data
-*  the metadata of an image: author, size, resolution of the image
-
-Computer networking: a group of two or more interconnected computing devices capable of sending or receiving data/or information for the purpose of communicating data electronically
-
-***
-
-![Computer Networking Example](https://ophtek.com/wp-content/uploads/2013/07/networking_540x405.jpg)
-
-Parallel computing: a computer with several processors that simultaneously executes multiple tasks assigned to them 
-
- 
-***
-![Parallel Computing Example](https://assets-global.website-files.com/5debb9b4f88fbc3f702d579e/61c9fbbd6ed8551b471954ea_Parallel-Computing-Diagram.gif)
-
-
-Distributed computing: when multiple computers containing multiple software components which work together to perform a certain task/share data i.e web search
-***
-
-![Distributed Computing Example](https://i2.wp.com/examplanning.com/wp-content/uploads/2018/06/Cloud-Computing-vs-Distributed-Computing.jpg?fit=750%2C501&ssl=1)
+| Term| Definition | Example/Code |
+| ------------- | ------------- |------------- |
+|Binary |A numerical scheme that only contains 0 and 1 numerical values |0000, 0101, 1010
+|Hexadecimal| Base 16 system that shows how binary is represented and is used in mathematics and computing| 0xAF12,0x8B3F,0xDE28  
+| Bit | Smallest unit of data which is either 1 or 0 | 0,1 |
+|Nibble| Any 4 Binary digits or half of a byte and is one hexadecimal digit | 0000=0
+|Byte | Represents 8 bits and is one character | 1111 1111 = 255
+|Lossless Compression| When a file size is compressed the quality of the picture remains the same and can be decompressed to its original quality | PNG
+|Lossy Compression| When a file size is compressed and the quality can't be returned to its original quality | JPG
+|Metadata| data that describes other data| Author, size, resolution of the image
+|Computer networking | a group of two or more interconnected computing devices capable of sending or receiving data/or information for the purpose of communicating data electronically |![Computer Networking Example](https://ophtek.com/wp-content/uploads/2013/07/networking_540x405.jpg)
+|Parallel computing | a computer with several processors that simultaneously executes multiple tasks assigned to them |![Parallel Computing Example](https://assets-global.website-files.com/5debb9b4f88fbc3f702d579e/61c9fbbd6ed8551b471954ea_Parallel-Computing-Diagram.gif)
+|Distributed computing| when multiple computers containing multiple software components which work together to perform a certain task/share data i.e web search |![Distributed Computing Example](https://i2.wp.com/examplanning.com/wp-content/uploads/2018/06/Cloud-Computing-vs-Distributed-Computing.jpg?fit=750%2C501&ssl=1)
 
 TCP/IP: The Internet protocol suite, commonly known as TCP/IP, is the set of communications protocols used in the Internet and similar computer networks
 
@@ -84,6 +56,7 @@ Sort: algorithm that puts elements of a list into an order. e.i numerical order 
 Search: Linear/Binary-Linear search is a method of finding elements in a list. While Binary search is a search that finds the middle element in a list.
 
 Blueprints: an outline of a software before projects and programs are actually made.
-https://docs.google.com/document/d/10t3g7Bj8szfaAFH1DEJqET9pDukgxZfRU0R14TBfsP0/edit
+* [Blueprint/ Wireframe](https://docs.google.com/document/d/1tb-dejgl3LDyOKPLLTXAAF7qAneWY_KO6omHmS9C-_Y/edit)
+
 
 
