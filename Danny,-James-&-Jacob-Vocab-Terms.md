@@ -84,6 +84,6 @@ Sort: algorithm that puts elements of a list into an order. e.i numerical order 
 Search: Linear/Binary-Linear search is a method of finding elements in a list. While Binary search is a search that finds the middle element in a list.
 
 Blueprints: an outline of a software before projects and programs are actually made.
-
+https://docs.google.com/document/d/10t3g7Bj8szfaAFH1DEJqET9pDukgxZfRU0R14TBfsP0/edit
 
 
