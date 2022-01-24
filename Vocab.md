@@ -75,8 +75,6 @@ Method - A procedure that defines the objects inside of a class
 Object - A piece of code that can be assigned classes and attributes to perform actions
 * **Ex.** ![IMG](https://cdn.ttgtmedia.com/rms/onlineimages/whatis-object_oriented_programming_half_column_mobile.png)
 
-Clash of Clans layout
-
 Procedures/Functions - A set of code that will perform a task, and will repeat the task whenever it is called upon.
 * **Ex.** `def weather():`
 
