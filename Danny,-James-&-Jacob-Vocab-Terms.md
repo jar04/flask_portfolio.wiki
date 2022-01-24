@@ -1,14 +1,23 @@
-Binary: A numerical scheme that only contains 0 and 1 numerical values
+Binary: A numerical scheme that only contains 0 and 1 numerical values 
+* 0000, 0101, 1010
 
 Hexadecimal: Base 16 system that shows how binary is represented and is used in mathematics and computing
+* 0xAF12,0x8B3F,0xDE28 
  
-Bit: Smallest unit of data which is either 1 or 0
+Bit: Smallest unit of data which is either 1 or 0 
+*  0,1
 
 Nibble: Any 4 Binary digits or half of a byte and is one hexadecimal digit 
+* 0000=0
 
-Lossless Compression: When a file size is compressed the quality of the picture remains the same and can be decompressed to its original quality (Ex: Png)
+Byte: Represents 8 bits and is one character 
+* 1111 1111 = 255
 
-Lossy Compression: When a file size is compressed and the quality can't be returned to its original quality  (Ex:jpg)
+Lossless Compression: When a file size is compressed the quality of the picture remains the same and can be decompressed to its original quality 
+* PNG
+
+Lossy Compression: When a file size is compressed and the quality can't be returned to its original quality 
+* JPG
 
 Metadata: data that describes other data. E.g. the metadata of an image: author, size, resolution of the image
 
