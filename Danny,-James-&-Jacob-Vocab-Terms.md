@@ -33,7 +33,7 @@ Basically, it’s able to store data even when the device is powered off.
 |Procedural Abstraction| Whenever the same operation is performed in different places of a program, procedural abstraction gives a name to these operations
 |Sort| algorithm that puts elements of a list into an order. e.i numerical order from least to greatest
 |Search| Linear/Binary-Linear search is a method of finding elements in a list. While Binary search is a search that finds the middle element in a list.
-|Blueprints| an outline of a software before projects and programs are actually made.|[Blueprint/ Wireframe](https://docs.google.com/document/d/1tb-dejgl3LDyOKPLLTXAAF7qAneWY_KO6omHmS9C-_Y/edit)
+|Blueprints| an outline of a software before projects and programs are actually made.|[Blueprint/Wireframe](https://docs.google.com/document/d/1tb-dejgl3LDyOKPLLTXAAF7qAneWY_KO6omHmS9C-_Y/edit)
 
 
 
