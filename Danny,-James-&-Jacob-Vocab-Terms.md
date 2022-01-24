@@ -28,7 +28,7 @@ Basically, it’s able to store data even when the device is powered off.
 |OOP| Object oriented programming is a computer programming model that organizes software design around an “objects”
 |Method| procedure associated with a class and defines the behavior of the objects that are created from the class
 |Object| abstract data type which can contain different attributes 
-|Procedures/Functions| Describes what a class-object can do 
+|Procedures/Functions| Describes what a class-object can do e.i def translate (): 
 |Data Abstraction| the reduction of a particular body of data to a simplified representation of the whole
 |Procedural Abstraction| Whenever the same operation is performed in different places of a program, procedural abstraction gives a name to these operations
 |Sort| algorithm that puts elements of a list into an order. e.i numerical order from least to greatest
