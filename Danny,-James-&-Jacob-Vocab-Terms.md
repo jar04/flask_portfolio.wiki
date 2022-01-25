@@ -23,7 +23,7 @@ Basically, it’s able to store data even when the device is powered off.|
 |REST| aka REST API, RESTful API. an architectural style for an API that uses HTTP requests to access and use data.|
 |APi| an interface that has a set of functions that allows programmers to access specific data of an application.|
 |Library| a set of pre-written code, collection of files|
-|Class| Class is a code template for creating objects and describes the contents of the objects that belong to it (can be compared to as a blueprint)|
+|Class| Class is a code template for creating objects and describes the contents of the objects that belong to it (can be compared to as a blueprint)|https://scriptverse.academy/img/tutorials/php-classes-and-objects.png
 |Attribute| An attribute is basically just data stored into a class that represents states or qualities of a class or method.|
 |OOP| Object oriented programming is a computer programming model that organizes software design around an “objects”|
 |Method| procedure associated with a class and defines the behavior of the objects that are created from the class|
