@@ -16,8 +16,7 @@
 |GET| A request on HTTP used to retrieve and request data from a specified resource in a server
 |POST| Used to send data to a server to create/update a source
 |MVC|  Model view controller. is a design pattern for relating user interface with underlying data models. The model holds data, the view displays data in a web page, and the controller holds the main logic.
-|CRUD| Create, Read, Update, and Delete. These 4 terms are emblematic of the basic processes needed in a persistent storage application mechanism. 
-Basically, it’s able to store data even when the device is powered off.|
+|CRUD| Create, Read, Update, and Delete. These 4 terms are emblematic of the basic processes needed in a persistent storage application mechanism. Basically, it’s able to store data even when the device is powered off.|
 |Fetch| Provides a JavaScript interface for accessing and manipulating parts of the HTTP pipeline|
 |Async| application programming interfaces that return data for requests either immediately or at a later time|
 |REST| aka REST API, RESTful API. an architectural style for an API that uses HTTP requests to access and use data.|
