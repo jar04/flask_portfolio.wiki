@@ -17,7 +17,7 @@
 |POST| Used to send data to a server to create/update a source|![Example](https://i.postimg.cc/FRxN0dJp/Screenshot-2022-01-25-092835.png)
 |MVC|  Model view controller. is a design pattern for relating user interface with underlying data models. The model holds data, the view displays data in a web page, and the controller holds the main logic.| An example would be BlueJay, a program which utilizes MVC design. 
 |CRUD| Create, Read, Update, and Delete. These 4 terms are emblematic of the basic processes needed in a persistent storage application mechanism. Basically, it’s able to store data even when the device is powered off.| https://github.com/jar04/flask_portfolio/tree/main/crud
-|Fetch| Provides a JavaScript interface for accessing and manipulating parts of the HTTP pipeline|https://www.google.com/url?sa=i&url=https%3A%2F%2Fcodeburst.io%2Ffetch-api-was-bringing-darkness-to-my-codebase-so-i-did-something-to-illuminate-it-7f2d8826e939&psig=AOvVaw1sdHqVNpWE_FU8wUyzE3b_&ust=1643232643449000&source=images&cd=vfe&ved=0CAsQjRxqFwoTCIj1qeLszfUCFQAAAAAdAAAAABAK
+|Fetch| Provides a JavaScript interface for accessing and manipulating parts of the HTTP pipeline|
 |Async| application programming interfaces that return data for requests either immediately or at a later time|
 |REST| aka REST API, RESTful API. an architectural style for an API that uses HTTP requests to access and use data.|
 |APi| an interface that has a set of functions that allows programmers to access specific data of an application.|
