@@ -17,20 +17,20 @@
 |POST| Used to send data to a server to create/update a source
 |MVC|  Model view controller. is a design pattern for relating user interface with underlying data models. The model holds data, the view displays data in a web page, and the controller holds the main logic.
 |CRUD| Create, Read, Update, and Delete. These 4 terms are emblematic of the basic processes needed in a persistent storage application mechanism. 
-Basically, it’s able to store data even when the device is powered off.
-|Fetch| Provides a JavaScript interface for accessing and manipulating parts of the HTTP pipeline
-|Async| application programming interfaces that return data for requests either immediately or at a later time
-|REST| aka REST API, RESTful API. an architectural style for an API that uses HTTP requests to access and use data.
-|APi| an interface that has a set of functions that allows programmers to access specific data of an application.
-|Library| a set of pre-written code, collection of files
-|Class| Class is a code template for creating objects and describes the contents of the objects that belong to it (can be compared to as a blueprint)
-|Attribute| An attribute is basically just data stored into a class that represents states or qualities of a class or method.
-|OOP| Object oriented programming is a computer programming model that organizes software design around an “objects”
-|Method| procedure associated with a class and defines the behavior of the objects that are created from the class
-|Object| abstract data type which can contain different attributes 
+Basically, it’s able to store data even when the device is powered off.|
+|Fetch| Provides a JavaScript interface for accessing and manipulating parts of the HTTP pipeline|
+|Async| application programming interfaces that return data for requests either immediately or at a later time|
+|REST| aka REST API, RESTful API. an architectural style for an API that uses HTTP requests to access and use data.|
+|APi| an interface that has a set of functions that allows programmers to access specific data of an application.|
+|Library| a set of pre-written code, collection of files|
+|Class| Class is a code template for creating objects and describes the contents of the objects that belong to it (can be compared to as a blueprint)|
+|Attribute| An attribute is basically just data stored into a class that represents states or qualities of a class or method.|
+|OOP| Object oriented programming is a computer programming model that organizes software design around an “objects”|
+|Method| procedure associated with a class and defines the behavior of the objects that are created from the class|
+|Object| abstract data type which can contain different attributes| 
 |Procedures/Functions| Describes what a class-object can do|e.i def translate (): 
 |Data Abstraction| the reduction of a particular body of data to a simplified representation of the whole|web api-->abstracting information/data
-|Procedural Abstraction| Whenever the same operation is performed in different places of a program, procedural abstraction gives a name to these operations
+|Procedural Abstraction| Whenever the same operation is performed in different places of a program, procedural abstraction gives a name to these operations|
 |Sort| algorithm that puts elements of a list into an order|e.i numerical order from least to greatest 
 |Search| Linear/Binary-Linear search is a method of finding elements in a list. While Binary search is a search that finds the middle element in a list.
 |Blueprints| an outline of a software before projects and programs are actually made.|[Blueprint/Wireframe](https://docs.google.com/document/d/1tb-dejgl3LDyOKPLLTXAAF7qAneWY_KO6omHmS9C-_Y/edit)
