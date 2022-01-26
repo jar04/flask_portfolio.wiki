@@ -19,7 +19,7 @@
 |CRUD| Create, Read, Update, and Delete. These 4 terms are emblematic of the basic processes needed in a persistent storage application mechanism. Basically, it’s able to store data even when the device is powered off.| https://github.com/jar04/flask_portfolio/tree/main/crud 
 |Fetch| Provides a JavaScript interface for accessing and manipulating parts of the HTTP pipeline| https://github.com/jar04/flask_portfolio/blob/8b2f5d15d585b4bab4ee623bac8831ebeb730401/crud/templates/search.html#L44-L50
 |Async| application programming interfaces that return data for requests either immediately or at a later time|https://github.com/jar04/flask_portfolio/tree/main/crud
-|REST| aka REST API, RESTful API. an architectural style for an API that uses HTTP requests to access and use data.|
+|REST| aka REST API, RESTful API. an architectural style for an API that uses HTTP requests to access and use data.|https://github.com/jar04/flask_portfolio/blob/8b2f5d15d585b4bab4ee623bac8831ebeb730401/main.py#L91
 |APi| an interface that has a set of functions that allows programmers to access specific data of an application.|https://github.com/jar04/flask_portfolio/blob/8b2f5d15d585b4bab4ee623bac8831ebeb730401/main.py#L59-L81
 |Library| a set of pre-written code, collection of files| An example would be of how JAVA provides a library.
 |Class| Class is a code template for creating objects and describes the contents of the objects that belong to it (can be compared to as a blueprint)|https://scriptverse.academy/img/tutorials/php-classes-and-objects.png|<div class="content_img" style="margin-left:2%">
