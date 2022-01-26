@@ -23,7 +23,7 @@
 |APi| an interface that has a set of functions that allows programmers to access specific data of an application.|https://github.com/jar04/flask_portfolio/blob/8b2f5d15d585b4bab4ee623bac8831ebeb730401/main.py#L59-L81
 |Library| a set of pre-written code, collection of files| An example would be of how JAVA provides a library.
 |Class| Class is a code template for creating objects and describes the contents of the objects that belong to it (can be compared to as a blueprint)|https://scriptverse.academy/img/tutorials/php-classes-and-objects.png|<div class="content_img" style="margin-left:2%">
-|Attribute| An attribute is basically just data stored into a class that represents states or qualities of a class or method.|
+|Attribute| An attribute is basically just data stored into a class that represents states or qualities of a class or method.| https://github.com/jar04/flask_portfolio/blob/8b2f5d15d585b4bab4ee623bac8831ebeb730401/main.py#L91
 |OOP| Object oriented programming is a computer programming model that organizes software design around an “objects”|
 |Method| procedure associated with a class and defines the behavior of the objects that are created from the class|
 |Object| abstract data type which can contain different attributes| 
