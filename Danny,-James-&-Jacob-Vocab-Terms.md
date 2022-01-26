@@ -27,9 +27,9 @@
 |OOP| Object oriented programming is a computer programming model that organizes software design around an “objects”|examples could be classes, objects or even methods
 |Method| procedure associated with a class and defines the behavior of the objects that are created from the class|@app.route('/weather', methods=['GET', 'POST'])
 |Object| abstract data type which can contain different attributes| 
-|Procedures/Functions| Describes what a class-object can do| ![Example](https://i.postimg.cc/FRxN0dJp/Screenshot-2022-01-25-092835.png)
+|Procedures/Functions| Describes what a class-object can do| ![Example](https://i.postimg.cc/FRxN0dJp/Screenshot-2022-01-25-092835.png) Ex. metadata --> information
 |Data Abstraction| the reduction of a particular body of data to a simplified representation of the whole|web api-->abstracting information/data
-|Procedural Abstraction| Whenever the same operation is performed in different places of a program, procedural abstraction gives a name to these operations|
+|Procedural Abstraction|Whenever the same operation is performed in different places of a program, procedural abstraction gives a name to these operations||Ex. metadata --> information
 |Sort| algorithm that puts elements of a list into an order|e.i numerical order from least to greatest 
 |Search| Linear/Binary-Linear search is a method of finding elements in a list. While Binary search is a search that finds the middle element in a list.| https://github.com/jar04/flask_portfolio/blob/8b2f5d15d585b4bab4ee623bac8831ebeb730401/crud/templates/search.html
 |Blueprints| an outline of a software before projects and programs are actually made.|[Blueprint/Wireframe](https://docs.google.com/document/d/1tb-dejgl3LDyOKPLLTXAAF7qAneWY_KO6omHmS9C-_Y/edit)
