@@ -1,14 +1,14 @@
 Program Overview:
-In our program, we plan on taking an INPUT from the USER. It will ask for an input with numbers ranging from 1 - 100, and then once the numbers are given, our program will have to guess the number that the user is thinking of. The numbers will be put into a list, and once the user selects a button, the procedure will be called and run through the numbers. Then it will display the function result, minimum will display lowest to highest, maximum will display highest to lowest, and average will average the numbers in the list.
+In our program, we plan on taking an INPUT from the USER. It will ask for an input, (less than, greater than, or equal to) and the code will store numbers ranging from 1 - 100. Our program will have to guess the number that the user is thinking of and the possible numbers will be put into a list, and once the user selects a button, the procedure will be called and determine what numbers must be kept or eliminated. Then it will display the function result: how many tries it took and whether the program was correct or not.
 
 Inputs: 
 Inputs will be given as prompts for numbers by the users. Should a number not be given, a proper response will be displayed.
 
 Lists:
-Lists will be exhibited inside of our code, as the numbers given by the user input will be stored inside a list.
+Lists will be exhibited inside of our code. The program will have to store values from 1-100, because the option of less than, greater than, or equal to will cause the code to eliminate certain values. 
 
 Procedure:
-Procedure for us will be limited by the inputs the user gives, as well as a 5 number limit, and it will be named 'numinput()' which will be called on later.
+Procedure for us will be limited by the inputs the user gives, as well as a 5 number limit, and it will be named 'comparisonInput()' which will be called on later.
 
 Sequencing:
 Sequencing will be shown in the 'for' loops that will be inside our functions, having 'if' and 'else' statements in proper ordering to determine things like the highest number in a list, the lowest number, and when to add to i to go through the list.
