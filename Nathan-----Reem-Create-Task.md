@@ -23,6 +23,9 @@ Iteration will be shown by going through each element inside of our lists using 
 
 Inputs from our users will be run through our procedure, which's output will be called to finally print it to the user. This output will be determined by the user input, and will vary depending on what numbers are put in. This will be put into our games page as a PBL project.
 
+### Commits so far
+[Commits](https://github.com/jar04/flask_portfolio/commit/5be430989e9eaed4c9ea5dc4c341e5f89a411a83)
+
 ### Video Plans
 Our plans for video will likely start off by showcasing code content, with text to narrate what pieces of code showcase what. Then afterwards, we will do 1 run for each output of the program.
 
