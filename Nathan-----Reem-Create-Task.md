@@ -5,12 +5,15 @@ In our program, we plan on taking an **INPUT** from the **USER**. It will ask fo
 
 ### Inputs 
 Inputs will be given as prompts for numbers by the users. Should a number not be given, a proper response will be displayed.
+int(input("Numbers...etc"))
 
 ### Lists 
 Lists will be exhibited inside of our code, as the numbers given by the user input will be stored inside a list.
+numbers = []
 
 ### Procedure 
 Procedure for us will be limited by the inputs the user gives, as well as a 5 number limit, and it will be named 'numinput()' which will be called on later.
+if number > 100 or number < 0
 
 ### Sequencing
 Sequencing will be shown in the 'for' loops that will be inside our functions, having 'if' and 'else' statements in proper ordering to determine things like the highest number in a list, the lowest number, and when to add to i to go through the list.
