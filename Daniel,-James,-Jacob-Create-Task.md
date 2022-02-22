@@ -1,5 +1,5 @@
 Program Overview:
-In our program, we plan on taking an INPUT value from the USER (from 1 to 100) and a "less than" or "greater than" operation. The program will have to guess the number that the user is thinking of and the possible numbers will be put into a list, and once the user selects a button, the procedure will be called and determine what numbers must be kept or eliminated. Then it will display the function result: how many tries it took and whether the program was correct or not.
+In our program, we plan on taking an INPUT from the USER. It will ask for an input, (less than, greater than, or equal to) and the code will store numbers ranging from 1 - 100. Our program will have to guess the number that the user is thinking of and the possible numbers will be put into a list, and once the user selects a button, the procedure will be called and determine what numbers must be kept or eliminated. Then it will display the function result: how many tries it took and whether the program was correct or not.
 
 Inputs: 
 Inputs will be given as prompts for numbers by the users. Should a number not be given, a proper response will be displayed.
@@ -14,7 +14,7 @@ Sequencing:
 Sequencing will be shown in the 'for' loops that will be inside our functions, having 'if' and 'else' statements in proper ordering to determine things like the highest number in a list, the lowest number, and when to add to i to go through the list.
 
 Selection:
-Selection will be shown in our 'if' and 'else' statements, to select if a certain variable will be chosen to go in the front of a list (min/max).
+Selection will be shown in our 'if ' and 'else' statements, to select if a certain variable will be chosen to go in the front of a list (min/max).
 
 Iteration:
 Iteration will be shown by going through each element inside of our lists using the 'for i in range'
