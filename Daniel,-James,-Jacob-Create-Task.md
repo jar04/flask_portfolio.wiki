@@ -29,7 +29,7 @@ Our plans for the written responses are encapsulated by our Initial create task 
 
 Daniel's Contributions:
 
-[Python file with program functions](https://github.com/jar04/flask_portfolio/blob/b603a7d07bf6f576cca764f46624d753fb515855/templates/random2.py#L1-L65)
-
-[html file code](https://github.com/jar04/flask_portfolio/blob/b603a7d07bf6f576cca764f46624d753fb515855/templates/layouts/danielcreate.html#L1-L42)
+* [Python file with program functions](https://github.com/jar04/flask_portfolio/blob/b603a7d07bf6f576cca764f46624d753fb515855/templates/random2.py#L1-L65)
+* [html file code](https://github.com/jar04/flask_portfolio/blob/b603a7d07bf6f576cca764f46624d753fb515855/templates/layouts/danielcreate.html#L1-L42)
+* [main.py app route](https://github.com/jar04/flask_portfolio/blob/b603a7d07bf6f576cca764f46624d753fb515855/main.py#L177-L189)
 
