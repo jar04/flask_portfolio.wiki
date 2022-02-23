@@ -27,7 +27,7 @@ Our plans for video will likely start off by showcasing code content, with text 
 Written Responses:
 Our plans for the written responses are encapsulated by our Initial create task project overview, and explaining how the program implements into our project's games page, the procedures the user input goes through to return the output, and explains how the numbers they give play a role in the output.
 
-Daniel's Contributions:
+**Daniel's Contributions:**
 
 * [Python file with program functions](https://github.com/jar04/flask_portfolio/blob/b603a7d07bf6f576cca764f46624d753fb515855/templates/random2.py#L1-L65)
 * [html file code](https://github.com/jar04/flask_portfolio/blob/b603a7d07bf6f576cca764f46624d753fb515855/templates/layouts/danielcreate.html#L1-L42)
