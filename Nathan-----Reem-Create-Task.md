@@ -29,8 +29,13 @@ Inputs from our users will be run through our procedure, which's output will be 
 ### Commits so far
 [Commits](https://github.com/jar04/flask_portfolio/commit/5be430989e9eaed4c9ea5dc4c341e5f89a411a83)
 
-### Video Plans
-Our plans for video will likely start off by showcasing code content, with text to narrate what pieces of code showcase what. Then afterwards, we will do 1 run for each output of the program.
-
 ### Written Responses
 Our plans for the written responses are encapsulated by our Initial create task project overview, and explaining how the program implements into our project's games page, the procedures the user input goes through to return the output, and explains how the numbers they give play a role in the output.
+## 3a
+- In our program, we plan on taking an **INPUT** from the **USER**. It will ask for 5 numbers, and then once the numbers are given, we will display **(MIN) (MAX) (AVG)**. For the video, we will do 1 run for each output of the program after a user input. This will be showing the inputs going into a list, then showing iteration for going through the lists, selection to display if a number is the lowest or highest then sequencing to check each number. The input is the user giving numbers, and the output will essentially show which number was the highest number, which one was the lowest number, and what the average for all of those numbers were.
+## 3b
+- 
+## 3c
+- 
+## 3d
+- 
