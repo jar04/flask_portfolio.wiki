@@ -28,7 +28,6 @@ Written Responses:
 Our plans for the written responses are encapsulated by our Initial create task project overview, and explaining how the program implements into our project's games page, the procedures the user input goes through to return the output, and explains how the numbers they give play a role in the output.
 
 **Daniel's Contributions:**
-* [Python file with program fnc] (https://github.com/jar04/flask_portfolio/blob/07ae32acf2ddf0aa8994580c6dad9dc748354fa7/templates/danielcreate.py#L1-L65)
+* [Python file with functions](https://github.com/jar04/flask_portfolio/blob/07ae32acf2ddf0aa8994580c6dad9dc748354fa7/templates/danielcreate.py#L1-L65)
 * [html file code](https://github.com/jar04/flask_portfolio/blob/07ae32acf2ddf0aa8994580c6dad9dc748354fa7/templates/layouts/seniortask.html#L1-L42)
 * [main.py app route](https://github.com/jar04/flask_portfolio/blob/07ae32acf2ddf0aa8994580c6dad9dc748354fa7/main.py#L177-L189)
-
