@@ -27,3 +27,7 @@ Inputs from our users will be run through our procedure, which's output will be 
 
 Written Responses
 Our plans for the written responses are encapsulated by our Initial create task project overview, and explaining how the program implements into our project's games page, the procedures the user input goes through to return the output, and explains how the numbers they give play a role in the output.
+
+
+###3a
+The overall purpose of the program is that the user is supposed to guess what number that the program has "selected". The program has to randomly generate and select a number from 1-100 and the user has to correctly guess that number within 10 tries. It meets all CB requirements. The overall purpose of the program is that the user is supposed to guess what number that the program has "selected". The program has to randomly generate and select a number from 1-100 and the user has to correctly guess that number within 10 tries. It meets all CB requirements. The overall purpose of the program is that the user is supposed to guess what number that the program has "selected". The program has to randomly generate and select a number from 1-100 and the user has to correctly guess that number within 10 tries. It meets all CB requirements. 
