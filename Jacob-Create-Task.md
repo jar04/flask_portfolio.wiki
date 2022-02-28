@@ -78,3 +78,4 @@ It is called after the user provides an input.  The program goes through selecti
             for (const resetPara of resetParas) {
                 resetPara.textContent = '';
             }`
+In the first call, the functions are calling for the outputs from function() and displaying it on the screen with alert. This is testing for the "min max avg" values that were calculated in function(). This will then display them once the button is pressed and called from the HTML buttons.
