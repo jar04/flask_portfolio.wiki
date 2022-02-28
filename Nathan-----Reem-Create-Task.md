@@ -35,26 +35,23 @@ Our plans for the written responses are encapsulated by our Initial create task 
 - In our program, we plan on taking an **INPUT** from the **USER**. It will ask for 5 numbers, and then once the numbers are given, we will display **(MIN) (MAX) (AVG)**. For the video, we will do 1 run for each output of the program after a user input. This will be showing the inputs going into a list, then showing iteration for going through the lists, selection to display if a number is the lowest or highest then sequencing to check each number. The input is the user giving numbers, and the output will essentially show which number was the highest number, which one was the lowest number, and what the average for all of those numbers were.
 ## 3b
 - `
-let list = document.getElementById("list");
-var li = document.createElement("li");
-            li.textContent = input.value;
-list.appendChild(li);
+var thelist = []
+
+thelist.push(input.value)
 `
-The name of the list is list
+The name of the list is thelist
 
-The data in the list shows the numbers that the user inputs and is used to find values
+The data in the list shows the numbers that the user inputs and is used to find values through iteration.
 
-Without the list the code wouldn't display any of the numbers the user input, as well as not be as user friendly.
+Without the list the code wouldn't display any of the numbers the user input, as well as not be able to check every number in the list.
 ## 3c
 - `
 add.addEventListener("click", function()
 
-if(min > input.value) { //compare input to min
-                    min = input.value;
-                }
-                if(max < input.value) { //compare input to max
-                    max = input.value; //enteredNumber;
-                }
+for (var i = 0; i < thelist.length; i++) {
+                if (thelist[i] < min) {min = thelist[i];}
+                if (thelist[i] > max) {max = thelist[i];}
+            }
 `
 The main function that does the the algorithms is named function(). Sequencing is shown by every input is gone through to check if it's lower or greater than the previous number. Selection is then performed if it is less or greater than to make it the bigger/smaller number. Then finally, the iteration is performed with every single "click" event. With every click of submitting a number the process is repeated again showing iteration.
 
