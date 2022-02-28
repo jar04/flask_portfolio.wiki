@@ -45,3 +45,17 @@ The overall purpose of the program is that the user is supposed to guess what nu
 The data in the list represents the guesses which the user made. The list is necessary in displaying the guesses that the user made.
 
 ### 3c
+`if (userGuess === randomNumber) {
+                lastResult.textContent = 'Congratulations! You got it right!';
+                lowOrHi.textContent = '';
+                setGameOver();
+            } else if (guessCount === 10) {
+                lastResult.textContent = 'GAME OVER';
+                lowOrHi.textContent = '';
+                setGameOver();
+            } else {
+                lastResult.textContent = 'Wrong!';
+                if(userGuess < randomNumber) {
+                    lowOrHi.textContent = 'Too low!' ;
+                } else if(userGuess > randomNumber) {
+                    lowOrHi.textContent = 'Too high!';`
