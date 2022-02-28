@@ -1,27 +1,24 @@
 ## Program Overview
 
-In my program, I plan on taking an  INPUT from the USER. It will ask for 5 numbers, and then once the numbers are given, we will display (MIN) (MAX) (AVG). The numbers will be put into a list, and once the user selects a button, the procedure will be called and run through the numbers. Then it will display the function result, minimum will display lowest to highest, maximum will display highest to lowest, and average will average the numbers in the list.
+In my program, I plan on taking an INPUT from the USER. The program will be a number guessing game in which the user has to guess the number that the program has randomly generated. The user will have ten tries to guess a number between 1-100. The program will also provide hints, such as alerting the user if the number was too or too low by comparing the user's input to the correct value. If the user correctly guesses the number, there will be a displayed message of "Congratulations, you guessed the number!" If the user exceeds the 10 tries, then there will be a message displayed, "Game over."
 
 ### Inputs
-Inputs will be given as prompts for numbers by the users. Should a number not be given, a proper response will be displayed. int(input("Numbers...etc"))
+The user will provide inputs in the form of numbers from 1-100. It is essential that the user provides these numbers, since the game is dependent on the user's participation. 
 
 ### Lists
-Lists will be exhibited inside of our code, as the numbers given by the user input will be stored inside a list. numbers = []
+There will be lists exhibited inside of the code, since the numbers given by the user input will be stored inside a list. numbers = [] The list of guesses will be displayed by the program in order to make the program more user friendly. This lets the user know how many guesses they have left as well as what values they previously tried.
 
 ### Procedure
-Procedure for us will be limited by the inputs the user gives, as well as a 5 number limit, and it will be named 'numinput()' which will be called on later. if number > 100 or number < 0
+Procedure for the program will be limited by the inputs the user gives, as well as an flexible 10 chances for the user to estimate the correct value. There will be functions which compare whether that limit has been exceeder or if the user was able to succeed within the constraints. 
 
 ### Sequencing
-Sequencing will be shown in the 'for' loops that will be inside our functions, having 'if' and 'else' statements in proper ordering to determine things like the highest number in a list, the lowest number, and when to add to i to go through the list.
+Sequencing will be shown in the 'for' loops that will be inside the functions. Having 'if' and 'else' statements in proper ordering to determine things, such as making the correct comparison whether the user's guess is the correct value or if they need to continue the game. 
 
 ### Selection
-Selection will be shown in our 'if ' and 'else' statements, to select if a certain variable will be chosen to go in the front of a list (min/max).
+Selection will be shown in the 'if ' and 'else' statements, in order to display the list of guesses, if the player has won or lost, or if their guess was too high or too low. 
 
 ### Iteration
-Iteration will be shown by going through each element inside of our lists using the 'for i in range'
-
-### Inputs
-Inputs from our users will be run through our procedure, which's output will be called to finally print it to the user. This output will be determined by the user input, and will vary depending on what numbers are put in. This will be put into our games page as a PBL project.
+Iteration will be shown by going through each element of the list to display it using the 'for i in range'.
 
 
 
