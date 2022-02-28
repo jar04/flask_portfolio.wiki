@@ -78,3 +78,7 @@ It is called after the user provides an input.  The program goes through selecti
 In the first call, the functions are calling for the outputs from function() and displaying it on the screen with alert. This is testing to see whether the user has exceeded their allowed number of tries and it is providing a button to reset the game. 
 
 In the second call, the function is getting the output from the function() to say that the function has stopped running. This call exists in order to provide the user with the opportunity to restart their paly of the game with another opportunity. 
+
+Conditions tested by the first and second calls are whether the player has exceeded their ten tries limit, if they have won, and if they want to continue. 
+
+The result of the first call is that the screen will tell the user that the game is over. The result of the second call is that the program will give the user the option to play another round and it will reset the game. 
