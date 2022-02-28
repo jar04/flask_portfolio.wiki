@@ -5,25 +5,25 @@ In my program, I plan on taking an  INPUT from the USER. It will ask for 5 numbe
 ### Inputs
 Inputs will be given as prompts for numbers by the users. Should a number not be given, a proper response will be displayed. int(input("Numbers...etc"))
 
-Lists
+### Lists
 Lists will be exhibited inside of our code, as the numbers given by the user input will be stored inside a list. numbers = []
 
-Procedure
+### Procedure
 Procedure for us will be limited by the inputs the user gives, as well as a 5 number limit, and it will be named 'numinput()' which will be called on later. if number > 100 or number < 0
 
-Sequencing
+### Sequencing
 Sequencing will be shown in the 'for' loops that will be inside our functions, having 'if' and 'else' statements in proper ordering to determine things like the highest number in a list, the lowest number, and when to add to i to go through the list.
 
-Selection
+### Selection
 Selection will be shown in our 'if ' and 'else' statements, to select if a certain variable will be chosen to go in the front of a list (min/max).
 
-Iteration
+### Iteration
 Iteration will be shown by going through each element inside of our lists using the 'for i in range'
 
+### Inputs
 Inputs from our users will be run through our procedure, which's output will be called to finally print it to the user. This output will be determined by the user input, and will vary depending on what numbers are put in. This will be put into our games page as a PBL project.
 
-Commits so far
-Commits
+
 
 Written Responses
 Our plans for the written responses are encapsulated by our Initial create task project overview, and explaining how the program implements into our project's games page, the procedures the user input goes through to return the output, and explains how the numbers they give play a role in the output.
