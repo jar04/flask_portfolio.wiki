@@ -36,3 +36,6 @@ The overall purpose of the program is that the user is supposed to guess what nu
 `const guesses = document.querySelector('.guesses');`
 `const guessField = document.querySelector('.guessField');`
 `guesses.textContent += userGuess + ' ';`
+
+`guesses.textContent += userGuess + ' ';`
+
