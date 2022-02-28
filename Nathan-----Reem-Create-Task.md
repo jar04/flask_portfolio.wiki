@@ -64,7 +64,27 @@ The main function that does the the algorithms is named function(). Sequencing i
 `
 This is the HTML where the javascript functions are "called". It is called whenever the input is put in and the submit button is pressed. Once this happens the javascript function is run. Essentially, our algorithm takes each input from a user and adds it to a variable called count and sum. Count is the total numbers in the list and Sum is the sum of the numbers in the list. It also then makes the min and max temporarily the first input number. After more numbers are added, the each get compared to the first number, and if they the highest or lowest value out of the previous numbers, they are set to min or max. After all that happens, finally average is calculated by taking sum/count.
 ## 3d
-- `
-<input type='number' id='input'>
-<input type='button' value='add to list' id='add' disabled="disabled">
+- 
 `
+function minvar() {
+     alert("Min:" + min);
+        }
+function maxvar() {
+     alert("Max:" + max);
+        }
+function avevar() {
+     alert("Avg:" + avg);
+        }
+`
+`
+function enableDisable() {
+            if(this.value === ""){
+                add.disabled = "disabled";
+            } else {
+                add.removeAttribute("disabled");
+            }
+        }
+`
+In the first call, the functions are calling for the outputs from function() and displaying it on the screen with alert. This is testing for the "min max avg" values that were calculated in function(). This will then display them once the button is pressed and called from the HTML buttons.
+
+In the second call, the function is getting the output from function() to say that the function has stopped running. This call is testing to make sure the function has stopped running, then it will reset the function so it can be run multiple times.
