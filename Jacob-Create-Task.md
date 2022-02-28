@@ -43,3 +43,5 @@ The overall purpose of the program is that the user is supposed to guess what nu
                 setGameOver();`
 
 The data in the list represents the guesses which the user made. The list is necessary in displaying the guesses that the user made.
+
+### 3c
