@@ -42,3 +42,4 @@ The overall purpose of the program is that the user is supposed to guess what nu
                 lowOrHi.textContent = '';
                 setGameOver();`
 
+The data in the list represents the guesses which the user made. 
