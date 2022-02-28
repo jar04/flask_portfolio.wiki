@@ -31,3 +31,8 @@ Our plans for the written responses are encapsulated by our Initial create task 
 
 ### 3a
 The overall purpose of the program is that the user is supposed to guess what number that the program has "selected". The program has to randomly generate and select a number from 1-100 and the user has to correctly guess that number within 10 tries. It meets all CB requirements. The overall purpose of the program is that the user is supposed to guess what number that the program has "selected". The program has to randomly generate and select a number from 1-100 and the user has to correctly guess that number within 10 tries. It meets all CB requirements. The overall purpose of the program is that the user is supposed to guess what number that the program has "selected". The program has to randomly generate and select a number from 1-100 and the user has to correctly guess that number within 10 tries. It meets all CB requirements. 
+
+### 3b
+`const guesses = document.querySelector('.guesses');
+const guessField = document.querySelector('.guessField');
+guesses.textContent += userGuess + ' ';`
