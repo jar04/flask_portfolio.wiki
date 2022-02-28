@@ -89,7 +89,7 @@ In the first call, the functions are calling for the outputs from function() and
 
 In the second call, the function is getting the output from function() to say that the function has stopped running. This call is testing to make sure the function has stopped running, then it will reset the function so it can be run multiple times.
 
-###Videos:
+### Videos:
 
 https://user-images.githubusercontent.com/89236893/155945051-6d3b7c1a-aa8d-48c9-be48-b9a02bbe01bc.mp4
 
