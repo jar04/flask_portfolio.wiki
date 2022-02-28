@@ -29,6 +29,33 @@ Our plans for video will likely start off by showcasing code content, with text 
 Written Responses:
 Our plans for the written responses are encapsulated by our Initial create task project overview, and explaining how the program implements into our project's games page, the procedures the user input goes through to return the output, and explains how the numbers they give play a role in the output.
 
+## James Program Overview 
+In my game or program, I get an input from the user and ask for 3 numbers. When the player starts the game a random value will be generated and the player will try to guess this number with a twist with balls and strikes. Once 3 digits are entered, the program will check the inputted number with the randomly generated number and give out balls and strikes accordingly.
+
+### Inputs
+Inputs will be 3 numbers from 0-9 that the players inputs and when input is >10 there will be an invalid input error
+
+### Lists
+Lists are used to store the digits that are user inputted and are stored until a new number is submitted
+
+### Procedure
+Procedure will be the various functions that are calculating the numbers and giving out the balls and strikes as well as the result if you player has to guess again or wins
+
+### Sequencing
+Use of "for" loops and if else statements as well as running the program in order for the result function that eventually leads to the digit checking and you win or guess option
+
+### Selection
+There are various if else statements on how to display the balls or strikes or neither for the inputted number compared to the randomly generated number
+
+### Iteration
+I used an iteration function that I created to run the code without having to repeat the same function multiple times especially when trying to guess
+
+### Inputs
+The inputs from the the user will run through the procedure and various functions which leads to the output as the guess or the win function. Also the strikes and balls are part of the output along with the result. This can be put into the games arcade inside our PBL project. 
+
+### Written Responses
+The written responses will use the code and explain how it fits with the create task. Through the use of various function, selection, and procedures show how the input of the 3 digits will get an output of the win or guess again along with the balls or strikes. 
+
 **Daniel's Contributions:**
 * [Python file with functions](https://github.com/jar04/flask_portfolio/blob/07ae32acf2ddf0aa8994580c6dad9dc748354fa7/templates/danielcreate.py#L1-L65)
 * [html file code](https://github.com/jar04/flask_portfolio/blob/07ae32acf2ddf0aa8994580c6dad9dc748354fa7/templates/layouts/seniortask.html#L1-L42)
