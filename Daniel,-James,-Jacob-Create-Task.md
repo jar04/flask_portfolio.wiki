@@ -1,5 +1,5 @@
 *Please note that each member did their 1-min video according to their unique game for more code contribution purposes*
-
+## Daniel Program Overview 
 Program Overview:
 In our program, we plan on taking an INPUT from the USER. It will ask for an input, (less than, greater than, or equal to) and the code will store numbers ranging from 1 - 100. Our program will have to guess the number that the user is thinking of and the possible numbers will be put into a list, and once the user selects a button, the procedure will be called and determine what numbers must be kept or eliminated. Then it will display the function result: how many tries it took and whether the program was correct or not.
 
@@ -25,9 +25,16 @@ Inputs from our users will be run through our html file, which's output will be 
 
 Video Plans:
 Our plans for video will likely start off by showcasing code content, with text to narrate what pieces of code showcase what. Then afterwards, we will do 1 run for each output of the program.
+[https://drive.google.com/file/d/1E3Nsytqk7KPXpaM4Kpo0sdhcUufiKv-O/view?usp=sharing](https://drive.google.com/file/d/1E3Nsytqk7KPXpaM4Kpo0sdhcUufiKv-O/view?usp=sharing)
 
 Written Responses:
 Our plans for the written responses are encapsulated by our Initial create task project overview, and explaining how the program implements into our project's games page, the procedures the user input goes through to return the output, and explains how the numbers they give play a role in the output.
+[https://docs.google.com/document/d/1zuJ0ZjySbj6A7cOa_FKLKmjovKmuj2vOkhrcBKFjGcM/edit?usp=sharing](https://docs.google.com/document/d/1zuJ0ZjySbj6A7cOa_FKLKmjovKmuj2vOkhrcBKFjGcM/edit?usp=sharing)
+
+**Daniel's Contributions:**
+* [Python file with functions](https://github.com/jar04/flask_portfolio/blob/07ae32acf2ddf0aa8994580c6dad9dc748354fa7/templates/danielcreate.py#L1-L65)
+* [html file code](https://github.com/jar04/flask_portfolio/blob/07ae32acf2ddf0aa8994580c6dad9dc748354fa7/templates/layouts/seniortask.html#L1-L42)
+* [main.py app route](https://github.com/jar04/flask_portfolio/blob/07ae32acf2ddf0aa8994580c6dad9dc748354fa7/main.py#L177-L189)
 
 ## James Program Overview 
 In my game or program, I get an input from the user and ask for 3 numbers. When the player starts the game a random value will be generated and the player will try to guess this number with a twist with balls and strikes. Once 3 digits are entered, the program will check the inputted number with the randomly generated number and give out balls and strikes accordingly.
@@ -56,7 +63,3 @@ The inputs from the the user will run through the procedure and various function
 ### Written Responses
 The written responses will use the code and explain how it fits with the create task. Through the use of various function, selection, and procedures show how the input of the 3 digits will get an output of the win or guess again along with the balls or strikes. 
 
-**Daniel's Contributions:**
-* [Python file with functions](https://github.com/jar04/flask_portfolio/blob/07ae32acf2ddf0aa8994580c6dad9dc748354fa7/templates/danielcreate.py#L1-L65)
-* [html file code](https://github.com/jar04/flask_portfolio/blob/07ae32acf2ddf0aa8994580c6dad9dc748354fa7/templates/layouts/seniortask.html#L1-L42)
-* [main.py app route](https://github.com/jar04/flask_portfolio/blob/07ae32acf2ddf0aa8994580c6dad9dc748354fa7/main.py#L177-L189)
