@@ -37,5 +37,8 @@ The overall purpose of the program is that the user is supposed to guess what nu
 `const guessField = document.querySelector('.guessField');`
 `guesses.textContent += userGuess + ' ';`
 
-`guesses.textContent += userGuess + ' ';`
+` if (userGuess === randomNumber) {
+                lastResult.textContent = 'Congratulations! You got it right!';
+                lowOrHi.textContent = '';
+                setGameOver();`
 
