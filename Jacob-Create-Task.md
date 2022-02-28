@@ -18,12 +18,12 @@ Sequencing will be shown in the 'for' loops that will be inside the functions. H
 Selection will be shown in the 'if ' and 'else' statements, in order to display the list of guesses, if the player has won or lost, or if their guess was too high or too low. 
 
 ### Iteration
-Iteration will be shown by going through each element of the list to display it using the 'for i in range'.
+Iteration will be shown by going through each element of the list to display it using the 'for i in range'. These values are the previous guesses by the user. 
 
 
 
 Written Responses
-Our plans for the written responses are encapsulated by our Initial create task project overview, and explaining how the program implements into our project's games page, the procedures the user input goes through to return the output, and explains how the numbers they give play a role in the output.
+The plans for the written responses are encapsulated by the Initial create task project overview, and explaining how the program implements into the project's games page, the procedures the user input goes through to return the output, and explains how the numbers they give play a role in the output.
 
 
 ### 3a
