@@ -88,3 +88,11 @@ function enableDisable() {
 In the first call, the functions are calling for the outputs from function() and displaying it on the screen with alert. This is testing for the "min max avg" values that were calculated in function(). This will then display them once the button is pressed and called from the HTML buttons.
 
 In the second call, the function is getting the output from function() to say that the function has stopped running. This call is testing to make sure the function has stopped running, then it will reset the function so it can be run multiple times.
+
+Videos:
+
+https://user-images.githubusercontent.com/89236893/155945051-6d3b7c1a-aa8d-48c9-be48-b9a02bbe01bc.mp4
+
+
+https://user-images.githubusercontent.com/89236893/155945087-776d7c2e-1004-413e-8fe8-8082039e949f.mp4
+
