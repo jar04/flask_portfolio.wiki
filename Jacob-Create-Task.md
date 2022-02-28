@@ -75,6 +75,6 @@ It is called after the user provides an input.  The program goes through selecti
             for (const resetPara of resetParas) {
                 resetPara.textContent = '';
             }`
-In the first call, the functions are calling for the outputs from function() and displaying it on the screen with alert. This is testing for the "min max avg" values that were calculated in function(). This will then display them once the button is pressed and called from the HTML buttons. 
+In the first call, the functions are calling for the outputs from function() and displaying it on the screen with alert. This is testing to see whether the user has exceeded their allowed number of tries and it is providing a button to reset the game. 
 
-In the second call, the function is getting the output from function() to say that the function has stopped running. This call is testing to make sure the function has stopped running, then it will reset the function so it can be run multiple times.
+In the second call, the function is getting the output from the function() to say that the function has stopped running. This call exists in order to provide the user with the opportunity to restart their paly of the game with another opportunity. 
