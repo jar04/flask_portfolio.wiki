@@ -63,7 +63,7 @@ It is called after the user provides an input.  The program goes through selecti
 
 ### 3d
 
-` function setGameOver() {
+`function setGameOver() {
             guessField.disabled = true;
             guessSubmit.disabled = true;
             resetButton = document.createElement('button');
@@ -71,8 +71,8 @@ It is called after the user provides an input.  The program goes through selecti
             document.body.appendChild(resetButton);
             resetButton.addEventListener('click', resetGame);
         }
-
-        function resetGame() {
+`
+  `      function resetGame() {
             guessCount = 1;
             const resetParas = document.querySelectorAll('.resultParas p');
             for (const resetPara of resetParas) {
