@@ -60,3 +60,22 @@ The data in the list represents the guesses which the user made. The list is nec
                 } else if(userGuess > randomNumber) {
                     lowOrHi.textContent = 'Too high!';`
 It is called after the user provides an input.  The program goes through selection and iteration in order to determine whether the user was able to correctly guess the value. In order to replicate the procedure, these are the necessary steps: the guess must be stored in the memory, the previous guesses must be stored in the list, and there must be logic for each guess. First, the program randomly generates a value and the user must try and input the correct value. That requires the developer to request input and then define a variable to store that information. Next, through iteration and sequencing, the program compares the input to the randomly generated value which it "thought of". If it's incorrect, it will state too high or too low to give the user a chance. However, if the user exceeds their ten chances, the program will state game over. 
+
+### 3d
+
+` function setGameOver() {
+            guessField.disabled = true;
+            guessSubmit.disabled = true;
+            resetButton = document.createElement('button');
+            resetButton.textContent = 'Start new game';
+            document.body.appendChild(resetButton);
+            resetButton.addEventListener('click', resetGame);
+        }
+
+        function resetGame() {
+            guessCount = 1;
+            const resetParas = document.querySelectorAll('.resultParas p');
+            for (const resetPara of resetParas) {
+                resetPara.textContent = '';
+            }`
+The overall purpose of the program is that the user is supposed to guess what number that the program has "selected". The program has to randomly generate and select a number from 1-100 and the user has to correctly guess that number within 10 tries. It meets all CB requirements. The overall purpose of the program is that the user is supposed to guess what number that the program has "selected". The program has to randomly generate and select a number from 1-100 and the user has to correctly guess that number within 10 tries. It meets all CB requirements. The overall purpose of the program is that the user is supposed to guess what number that the program has "selected". The program has to randomly generate and select a number from 1-100 and the user has to correctly guess that number within 10 tries. It meets all CB requirements. It is called after the user provides an input.  The program goes through selection and iteration in order to determine whether the user was able to correctly guess the value. In order to replicate the procedure, these are the necessary steps: the guess must be stored in the memory, the previous guesses must be stored in the list, and there must be logic for each guess. First, the program randomly generates a value and the user must try and input the correct value. That requires the developer to request input and then define a variable to store that information. Next, through iteration and sequencing, the program compares the input to the randomly generated value which it "thought of". If it's incorrect, it will state too high or too low to give the user a chance. However, if the user exceeds their ten chances, the program will state game over. 
