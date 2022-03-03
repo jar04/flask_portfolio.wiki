@@ -92,7 +92,7 @@ In the second call, the function is getting the output from function() to say th
 ### Reem Written Response
 Our plans for the written responses are encapsulated by our Initial create task project overview, and explaining how the program implements into our project's games page, the procedures the user input goes through to return the output, and explains how the numbers they give play a role in the output.
 ## 3a
-- The program takes an **INPUT** from the **USER**. You can input a certain number of inputs, then you can click on any of the three buttons **(MIN) (MAX) (AVG)** to get an output. In the video, we will show a quick run with a couple of numbers. This will be showing the inputs going into a list, then showing iteration for going through the lists, selection to display if a number is the lowest or highest then sequencing to check each number. The input is the user giving numbers, and the output will essentially show which number was the highest number, which one was the lowest number, and what the average for all of those numbers were.
+- We intend to use the USER'S INPUT in our software. It will ask for 5 digits, after which we will show (MIN) (MAX) on the screen (AVG). For the video, we'll do one run for each program output following user input. This will illustrate the inputs into a list, iteration over the lists, selection to display if a number is the lowest or highest, and sequencing to verify each number. The user provides numbers as input, and the output essentially shows which number was the highest, which number was the lowest, and what the average of all those values was.
 ## 3b
 - `
 let list = document.getElementById("list");
