@@ -102,9 +102,9 @@ list.appendChild(li);
 `
 The name of the list is list
 
-The data in the list shows the numbers that the user inputs and is used to find values
+The data in the list displays the numbers entered by the user and is used to calculate values.
 
-Without the list the code wouldn't display any of the numbers the user input, as well as not be as user friendly.
+The code would not display any of the numbers entered by the user if the list was not there, and it would also be less user-friendly.
 ## 3c
 - `
 add.addEventListener("click", function()
@@ -116,13 +116,13 @@ if(min > input.value) { //compare input to min
                     max = input.value; //enteredNumber;
                 }
 `
-The main function that does the the algorithms is named function(). Sequencing is shown by every input is gone through to check if it's lower or greater than the previous number. Selection is then performed if it is less or greater than to make it the bigger/smaller number. Then finally, the iteration is performed with every single "click" event. With every click of submitting a number the process is repeated again showing iteration.
+the primary function that performs the algorithms which is named function(). Every input is checked to see if it is lower or higher than the previous value, demonstrating sequencing. If it is less or greater than, a selection is made to make it the larger or smaller number. The loop is then repeated for each and every "click" event. The procedure is repeated with each click of inputting a number, demonstrating iteration.
 
 `
 <input type='number' id='input'>
 <input type='button' value='add to list' id='add' disabled="disabled">
 `
-This is the HTML where the javascript functions are "called". It is called whenever the input is put in and the submit button is pressed. Once this happens the javascript function is run. Essentially, our algorithm takes each input from a user and adds it to a variable called count and sum. Count is the total numbers in the list and Sum is the sum of the numbers in the list. It also then makes the min and max temporarily the first input number. After more numbers are added, the each get compared to the first number, and if they the highest or lowest value out of the previous numbers, they are set to min or max. After all that happens, finally average is calculated by taking sum/count.
+The javascript methods are "called" from this HTML. It is triggered whenever the user enters data and presses the submit button. After that, the javascript function is executed. Essentially, our algorithm accepts each user input and adds it to a count and total variable. The total number of items in the list is counted, and the total number of items in the list is Sum. It also temporarily makes the min and max the initial input numbers. After further numbers are added, each one is compared to the first, and if it has the greatest or lowest value among the prior numbers, it is set to min or max. After all of this has occurred, the average is computed using the sum.
 ## 3d
 - 
 `
@@ -145,9 +145,9 @@ function enableDisable() {
             }
         }
 `
-In the first call, the functions are calling for the outputs from function() and displaying it on the screen with alert. This is testing for the "min max avg" values that were calculated in function(). This will then display them once the button is pressed and called from the HTML buttons.
+The functions in the first call request the outputs from function() and display them on the screen using alert. This is a test to see if the "min max average" values calculated in function() are calculated correctly. Once the button is pressed and called from the HTML buttons, they will be shown.
 
-In the second call, the function is getting the output from function() to say that the function has stopped running. This call is testing to make sure the function has stopped running, then it will reset the function so it can be run multiple times.
+The function gets the output from function() in the second call, which indicates that the function has ended executing. This call checks to see if the function has ceased executing before resetting it to allow it to be repeated many times.
 
 ### Videos:
 
